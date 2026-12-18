@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-filetree">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # js-filetree
+
+[![CI](https://github.com/hexlet-components/js-filetree/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/js-filetree/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/js-filetree/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/js-filetree/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-filetree), образовательного проекта.
 
 Дерево файлов в браузере: сворачивание папок, выбор файла, отрисовка из данных.
 
@@ -16,9 +32,3 @@ make test
 ```
 
 Читать стоит `src/FileManager.js` — там состояние и логика; `src/domUtils.js` отвечает только за отрисовку.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-filetree)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-filetree).
